@@ -1,4 +1,5 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://salimsamimy50-byte.github.io/easy-move-cambridge-Copy/sitemap.xml
+Sitemap: https://easymovecambridge.co.uk/sitemap.xml
